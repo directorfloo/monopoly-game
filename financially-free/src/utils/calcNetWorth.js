@@ -1,0 +1,1 @@
+export const calcNetWorth = (cash, loanBalance) => cash - loanBalance;
